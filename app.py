@@ -243,8 +243,9 @@ else:
     # Train
     if train_btn:
         preproc = build_preprocessor(num_cols, cat_cols)
-        X = df.drop(columns=['Loan_Approved'])
-        y = df['Loan_Approved']
+        train_df = df.dropna(subset=['Loan_Approved'])
+        X = train_df.drop(columns=['Loan_Approved'])
+        y = train_df['Loan_Approved']
         X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=test_size, random_state=int(random_state))
 
         if model_name == 'Logistic Regression':
