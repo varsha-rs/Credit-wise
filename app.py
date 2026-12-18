@@ -30,13 +30,14 @@ def load_data(path="loan_approval_data.csv"):
 
 @st.cache_data
 def preprocess_target(df, target='Loan_Approved'):
-    if df[target].dtype == 'O':
+    if not pd.api.types.is_numeric_dtype(df[target]):
+        df = df.copy()
         df[target] = df[target].map({'No': 0, 'Yes': 1})
     return df
 
 @st.cache_data
 def get_feature_lists(df, target='Loan_Approved'):
-    cat_cols = df.select_dtypes(include=['object']).columns.tolist()
+    cat_cols = df.select_dtypes(include=['object', 'string', 'category']).columns.tolist()
     if target in cat_cols:
         cat_cols.remove(target)
     num_cols = df.select_dtypes(include=['number']).columns.tolist()
