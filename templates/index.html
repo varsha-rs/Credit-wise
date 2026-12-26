@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Credit Wise — AI-powered loan approval prediction system using Naive Bayes, Logistic Regression, and KNN machine learning models.">
   <title>Credit Wise | AI Loan Approval System</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💳</text></svg>">
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -353,7 +354,7 @@
         <span class="demo-hint">Pre-fill with a real applicant from the dataset</span>
       </div>
 
-      <form id="loanForm" class="loan-form glass-card" onsubmit="return false">
+      <form id="loanForm" class="loan-form glass-card" onsubmit="return false" novalidate>
         <!-- Step 1: Financial Info -->
         <div class="form-step active" id="step1">
           <h3 class="step-title">💰 Financial Information</h3>
@@ -392,7 +393,7 @@
             </div>
           </div>
           <div class="step-nav">
-            <button class="btn btn-primary" onclick="goNextStep(2)">Next: Personal Info →</button>
+            <button type="button" class="btn btn-primary" onclick="goNextStep(2)">Next: Personal Info →</button>
           </div>
         </div>
 
@@ -451,8 +452,8 @@
             </div>
           </div>
           <div class="step-nav">
-            <button class="btn btn-ghost" onclick="nextStep(1)">← Back</button>
-            <button class="btn btn-primary" onclick="goNextStep(3)">Next: Loan Details →</button>
+            <button type="button" class="btn btn-ghost" onclick="nextStep(1)">← Back</button>
+            <button type="button" class="btn btn-primary" onclick="goNextStep(3)">Next: Loan Details →</button>
           </div>
         </div>
 
@@ -488,8 +489,8 @@
             </div>
           </div>
           <div class="step-nav">
-            <button class="btn btn-ghost" onclick="nextStep(2)">← Back</button>
-            <button class="btn btn-primary" id="predictBtn" onclick="submitPrediction()">
+            <button type="button" class="btn btn-ghost" onclick="nextStep(2)">← Back</button>
+            <button type="button" class="btn btn-primary" id="predictBtn" onclick="submitPrediction()">
               🔮 Get AI Prediction
             </button>
           </div>
@@ -501,7 +502,7 @@
             <!-- Injected by JS -->
           </div>
           <div class="step-nav" style="justify-content:center;margin-top:2rem">
-            <button class="btn btn-ghost" onclick="resetForm()">← New Prediction</button>
+            <button type="button" class="btn btn-ghost" onclick="resetForm()">← New Prediction</button>
           </div>
         </div>
       </form>

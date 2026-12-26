@@ -510,8 +510,10 @@ img{max-width:100%}
   .chart-grid{grid-template-columns:1fr}
   .feature-grid{grid-template-columns:1fr}
   .model-cards{grid-template-columns:1fr}
+  .model-compare-grid{grid-template-columns:1fr}
   .form-grid{grid-template-columns:1fr}
   .result-grid{grid-template-columns:1fr 1fr}
-  .steps-bar{gap:4px}
+  .steps-bar{flex-wrap:wrap;gap:6px}
   .step-line{width:20px}
+  .cw-toast{max-width:calc(100vw - 32px);white-space:normal;text-align:center}
 }

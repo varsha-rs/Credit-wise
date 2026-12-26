@@ -604,7 +604,7 @@ function renderResult(result, payload) {
       </div>
 
       <!-- PDF Download -->
-      <button class="pdf-btn" onclick="downloadPDF()">📄 Download PDF Report</button>
+      <button type="button" class="pdf-btn" onclick="downloadPDF()">📄 Download PDF Report</button>
 
     </div>`;
 
