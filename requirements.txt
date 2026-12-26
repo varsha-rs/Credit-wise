@@ -1,6 +1,5 @@
-streamlit
+flask
+gunicorn
 pandas
-plotly
-scikit-learn
 numpy
-seaborn
+scikit-learn
